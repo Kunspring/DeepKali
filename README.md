@@ -11,15 +11,15 @@
 
 ```
 ┌ DeepKali — AI 驾驭 Kali ───────────────────────────────┐
-│ 💬 对话                    │ 🛠 工具执行               │
-│ 你 扫描一下 127.0.0.1      │ ▶ run_command {nmap -F …}│
-│ 🤔 agent 思考中…           │ ✔ run_command 完成        │
-│ 🛠 调用 run_command         │ Starting Nmap 7.95 …     │
+│ 💬 对话                     │ 🛠 工具执行                │
+│ 你 扫描一下 127.0.0.1        │ ▶ run_command {nmap …}   │
+│ 🤔 agent 思考中…            │ ✔ run_command 完成        │
+│ 🛠 调用 run_command         │ Starting Nmap 7.95 …      │
 │ DeepKali 目标 22/tcp open…  │ 22/tcp  open  ssh         │
-│ ⚠ 危险操作确认             │                          │
-│  爆破/口令攻击工具          │                          │
-│  [hydra -l admin …]        │                          │
-│   ✖ 拒绝        ✔ 允许     │                          │
+│ ⚠ 危险操作确认              │                           │
+│  爆破/口令攻击工具           │                           │
+│  [hydra -l admin …]        │                           │
+│   ✖ 拒绝        ✔ 允许     │                           │
 └────────────────────────────────────────────────────────┘
 ```
 
